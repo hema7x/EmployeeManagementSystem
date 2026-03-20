@@ -1,0 +1,14 @@
+# Employee Management System
+
+A simple Java project to manage employee records using Object-Oriented Programming (OOP) principles.
+
+## Features
+- Add, view, update, and delete employee records
+- Uses an in-memory ArrayList to store employee data
+- Demonstrates basic CRUD operations in Java
+
+## Skills
+- Java
+- OOP
+- CRUD operations
+- ArrayListس
